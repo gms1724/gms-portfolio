@@ -1,0 +1,1 @@
+Open Duck Mini v2 by Antoine Pirrone and contributors. Project-authored visual meshes and robot frames adapted from https://github.com/apirrone/Open_Duck_Mini/tree/b23317a485b3cec7d8417f352478778b3475173c; Apache-2.0. Meshes simplified and converted, with an illustrative walk cycle. Independent of NVIDIA, Disney and Pollen Robotics; no vendor servo CAD included.

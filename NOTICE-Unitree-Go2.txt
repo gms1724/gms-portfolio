@@ -1,0 +1,2 @@
+Unitree Go2 visual and MJCF geometry, Unitree Robotics, via Google DeepMind MuJoCo Menagerie, BSD 3-Clause. Geometry simplified and converted.
+https://github.com/google-deepmind/mujoco_menagerie/tree/a1fdbbd299fac0ac63c22b273f7eda270aed728b/unitree_go2

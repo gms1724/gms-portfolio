@@ -1,0 +1,6 @@
+GMS portfolio voice clips
+Synthesized locally using Kokoro-82M and its af_bella stock voice, using the full-precision release.
+Model information: https://huggingface.co/hexgrad/Kokoro-82M
+Model license: Apache 2.0. The model, voice weights and generator are not included in this website.
+The site includes only the generated MP3s and their transcript-to-file mapping.
+No voice cloning, microphone recording, external API key, or voice account is used to play these clips.

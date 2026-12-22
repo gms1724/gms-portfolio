@@ -1,0 +1,3 @@
+ABB IRB 2400 visual mesh and joint frames: ROS-Industrial abb_irb2400_support, Apache-2.0.
+Upstream: https://github.com/ros-industrial/abb/tree/45f4769d826cf3ac62a65495f2db67b78b0c81df/abb_irb2400_support
+Adaptation: DAE triangles/normals converted to browser buffers; positions quantized to 0.1 mm. No manufacturer controller code or certification.
